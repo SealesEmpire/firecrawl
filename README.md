@@ -37,6 +37,10 @@
 
 ---
 
+> **Seale's Empire Fork** — This is a fork of [Firecrawl](https://github.com/firecrawl/firecrawl) maintained by [Seale's Empire](https://github.com/SealesEmpire).
+
+---
+
 # **🔥 Firecrawl**
 
 **Turn websites into LLM-ready data.** 
